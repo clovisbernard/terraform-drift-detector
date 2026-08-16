@@ -1,0 +1,23 @@
+# Compiled binaries
+/bin/
+
+# Runtime data
+*.db
+*.db-shm
+*.db-wal
+
+# Terraform state may contain secrets. Keep only committed test fixtures.
+*.tfstate
+*.tfstate.*
+!testdata/state/*.tfstate
+
+# Local credentials and environment overrides
+.env
+.env.*
+*.pem
+*.key
+
+# Editor and OS metadata
+.DS_Store
+.idea/
+.vscode/
