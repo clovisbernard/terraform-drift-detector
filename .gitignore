@@ -16,6 +16,8 @@
 .env.*
 *.pem
 *.key
+configs/*.local.yaml
+configs/*.local.yml
 
 # Editor and OS metadata
 .DS_Store
